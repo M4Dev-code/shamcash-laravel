@@ -2,8 +2,10 @@
 
 # 💳 Laravel ShamCash
 
-**A community Laravel SDK for the ShamCash / Sand Logix E-Payment API v1.0.0**
+**A community Laravel SDK for the ShamCash E-Payment API v1.0.0**
 
+[![Latest Version](https://img.shields.io/packagist/v/m4dev/shamcash-laravel)](https://packagist.org/packages/m4dev/shamcash-laravel)
+[![Total Downloads](https://img.shields.io/packagist/dt/m4dev/shamcash-laravel)](https://packagist.org/packages/m4dev/shamcash-laravel)
 [![Tests](https://github.com/M4Dev-code/shamcash-laravel/actions/workflows/tests.yml/badge.svg)](https://github.com/M4Dev-code/shamcash-laravel/actions/workflows/tests.yml)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-11%20%7C%2012%20%7C%2013-FF2D20?logo=laravel&logoColor=white)
@@ -33,11 +35,8 @@
 
 ## 📦 Installation
 
-Add the GitHub repository to your application, then require the package:
-
 ```bash
-composer config repositories.shamcash vcs https://github.com/M4Dev-code/shamcash-laravel
-composer require m4dev/shamcash-laravel:dev-main
+composer require m4dev/shamcash-laravel
 php artisan vendor:publish --tag=shamcash-config
 ```
 
@@ -308,4 +307,4 @@ Request sandbox credentials from ShamCash support. The sandbox confirmation code
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE). © 2026 M4Dev-code
+Released under the [MIT License](LICENSE). © 2027 M4Dev-code
