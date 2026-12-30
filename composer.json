@@ -2,6 +2,7 @@
   "name": "m4dev/shamcash-laravel",
   "description": "Laravel integration for ShamCash E-Payment API v1.0.0",
   "type": "library",
+  "license": "MIT",
   "require": {
     "php": "^8.2",
     "ext-openssl": "*",
