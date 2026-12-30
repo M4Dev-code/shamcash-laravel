@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Laravel ShamCash
 
 Community Laravel SDK for ShamCash / Sand Logix E-Payment API v1.0.0 (2026-06-01). Not an official vendor package.
@@ -6,15 +7,14 @@ Community Laravel SDK for ShamCash / Sand Logix E-Payment API v1.0.0 (2026-06-01
 
 PHP 8.2+ (64-bit), OpenSSL, Laravel 11/12/13 (subject to framework PHP requirements). Compatibility targets are declared in Composer; framework integration has not been executed in this environment.
 
-Copy this directory into your Laravel application's `packages/shamcash-laravel`, then run from the application root:
+Run from the application root:
 
 ```bash
-composer config repositories.shamcash path packages/shamcash-laravel
-composer require m4dev/shamcash-laravel:@dev
+composer require m4dev/shamcash-laravel
 php artisan vendor:publish --tag=shamcash-config
 ```
 
-The package uses Laravel auto-discovery. It is not published to Packagist. For deployment, commit the package directory or use your own private Composer/VCS repository.
+The package uses Laravel auto-discovery. 
 
 Set server-only environment variables (obtain all three credentials from ShamCash support):
 
@@ -196,13 +196,8 @@ Run `php tests/run.php` or `composer test`. The dependency-free suite checks JWE
 
 Source: supplied ShamCash E-Payment Document v1.0.0, sections 4–12. The gateway's sandbox and Laravel dependency integration have not been verified here.
 
-## Installation directly from GitHub
 
-After the repository has been published, run from your Laravel application:
-
-```bash
-composer config repositories.shamcash vcs https://github.com/m4dev/shamcash-laravel.git
-composer require m4dev/shamcash-laravel:dev-main
-```
-
-After tagging a stable release and registering the package on Packagist, use `composer require m4dev/shamcash-laravel`.
+=======
+# shamcash-laravel
+Laravel SDK for ShamCash . use the official Gateway but it is not an official vendor package. 
+>>>>>>> 973ca12e83a243e5e683021e2d8c1a3e1d67ebc4
