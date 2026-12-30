@@ -1,0 +1,32 @@
+{
+  "name": "m4dev/shamcash-laravel",
+  "description": "Laravel integration for ShamCash E-Payment API v1.0.0",
+  "type": "library",
+  "require": {
+    "php": "^8.2",
+    "ext-openssl": "*",
+    "illuminate/support": "^11.0|^12.0|^13.0",
+    "illuminate/http": "^11.0|^12.0|^13.0",
+    "illuminate/routing": "^11.0|^12.0|^13.0",
+    "illuminate/contracts": "^11.0|^12.0|^13.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ShamCash\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "ShamCash\\ShamCashServiceProvider"
+      ],
+      "aliases": {
+        "ShamCash": "ShamCash\\Facades\\ShamCash"
+      }
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "homepage": "https://github.com/m4dev/shamcash-laravel"
+}
