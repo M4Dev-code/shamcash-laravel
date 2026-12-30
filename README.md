@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Laravel ShamCash
 
 Community Laravel SDK for ShamCash / Sand Logix E-Payment API v1.0.0 (2026-06-01). Not an official vendor package.
@@ -200,4 +199,3 @@ Source: supplied ShamCash E-Payment Document v1.0.0, sections 4–12. The gatewa
 =======
 # shamcash-laravel
 Laravel SDK for ShamCash . use the official Gateway but it is not an official vendor package. 
->>>>>>> 973ca12e83a243e5e683021e2d8c1a3e1d67ebc4
